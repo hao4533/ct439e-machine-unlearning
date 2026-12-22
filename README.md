@@ -1,7 +1,5 @@
 # Phụ lục: Hướng dẫn cài đặt và chạy mã nguồn
 
-Mã nguồn: https://github.com/hao4533/ct439e-machine-unlearning
-
 ## 1. Tổng quan
 
 | Thứ tự | Tệp | Vai trò | Đầu ra chính |
